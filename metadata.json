@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý AI Tạo Đề Ôn Tập Tiếng Việt Lớp 5",
+  "description": "Ứng dụng hỗ trợ giáo viên tiểu học đọc ma trận đề Word, phân tích sách giáo khoa Tiếng Việt lớp 5, tạo đề ôn tập bằng Gemini và xuất riêng file đề học sinh & đáp án giáo viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
